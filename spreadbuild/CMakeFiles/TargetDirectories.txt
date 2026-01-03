@@ -1,0 +1,3 @@
+/home/gurpreet/thickgem/Spread/spreadbuild/CMakeFiles/lem.dir
+/home/gurpreet/thickgem/Spread/spreadbuild/CMakeFiles/edit_cache.dir
+/home/gurpreet/thickgem/Spread/spreadbuild/CMakeFiles/rebuild_cache.dir
